@@ -1,0 +1,137 @@
+<html>
+    <head>
+        <title>Vacancy</title>
+        <link rel="icon" type="image/png" href="Images/Сердечко.png">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="Vacancy.css">
+    </head>
+    <body>
+
+        <header class="header">
+            <img class="logo" src="Images/Coffee Dr Logo.png" alt="Coffee Dr" draggable="false">
+            <h1 data-i18n="h1">Работа в CD</h1>
+            <div class="Languages">
+                <ul>
+                    <li><img src="Images/Язык смена.png" alt="Язык" draggable="false"></li>
+                    <li data-i18n="lang">Язык</li>
+                </ul>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="intro">
+                <h2 class="title" data-i18n="intro_title">Стань частью команды Coffee Dr</h2>
+                <span class="subtitle" data-i18n="intro_sub">Стань частью команды Coffee Dr</span>
+                <p data-i18n="intro_text">Мы растём по всему Казахстану, а в 2028 году выходим на мировой рынок. Ищем тех, кто любит кофе так же сильно, как мы, и хочет расти вместе с нами.</p>
+                <button type="button" class="apply-btn" id="openModal" data-i18n="btn_apply">Оставить заявку</button>
+            </section>
+
+            <section class="why">
+                <h2 class="title" data-i18n="why_title">Почему выбирают нас</h2>
+                <span class="subtitle" data-i18n="why_sub">Больше, чем просто работа</span>
+                <ul class="why-list">
+                    <li data-i18n="why_1">Обучение с нуля. Не страшно, если у тебя нет опыта — наши шеф-бариста и технологи всему научат. Оплачиваемая стажировка с первого дня.</li>
+                    <li data-i18n="why_2">Собственное производство и порядок. Ты работаешь со свежим зерном с нашего завода, на современном оборудовании и в идеально чистых, стерильных условиях.</li>
+                    <li data-i18n="why_3">Стабильность и рост. Своевременная зарплата, бонусы за продажи и реальный шанс вырасти от бариста до управляющего кофейней, бренд-шефа или специалиста в международном филиале.</li>
+                    <li data-i18n="why_4">Дружная команда. У нас нет токсичных начальников. Мы помогаем друг другу, отмечаем праздники вместе и поддерживаем тёплую атмосферу.</li>
+                    <li data-i18n="why_5">Приятные бонусы. Бесплатный кофе и выпечка на смене, корпоративная форма и скидка 5% для тебя и твоих близких во всех кофейнях сети.</li>
+                </ul>
+            </section>
+
+            <section class="schedule">
+                <h2 class="title" data-i18n="sched_title">График работы</h2>
+                <span class="subtitle" data-i18n="sched_sub">Комфортный график — без ночных смен</span>
+                <div class="schedule-grid">
+                    <div class="sched-col">
+                        <div class="sched-head" data-i18n="sched_days">Дни недели</div>
+                        <div class="sched-row" data-i18n="sched_d1">Пн – Пт</div>
+                        <div class="sched-row" data-i18n="sched_d2">Сб – Вс</div>
+                    </div>
+                    <div class="sched-col">
+                        <div class="sched-head" data-i18n="sched_time">Время работы кофейни</div>
+                        <div class="sched-row">08:00 – 19:00</div>
+                        <div class="sched-row">09:00 – 18:00</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="who">
+                <h2 class="title" data-i18n="who_title">Кого мы ищем</h2>
+                <span class="subtitle" data-i18n="who_sub">Открытые вакансии</span>
+                <ol class="who-list">
+                    <li data-i18n="who_1">Бариста — варить вкусный кофе, общаться с гостями, поддерживать уют и чистоту на баре.</li>
+                    <li data-i18n="who_2">Пекарь / Кондитер — готовить свежие круассаны, десерты и выпечку на нашем производстве или прямо в кофейне.</li>
+                    <li data-i18n="who_3">Специалист производства (Ростерия) — участвовать в обжарке, контроле качества и упаковке зерна на заводе Coffee Dr.</li>
+                    <li data-i18n="who_4">Администратор / Управляющий — следить за работой точки, помогать команде и делать так, чтобы каждый гость уходил с улыбкой.</li>
+                </ol>
+            </section>
+        </main>
+
+        <div class="modal-overlay" id="modalOverlay">
+            <div class="modal-box">
+                <h2 data-i18n="modal_title">Призыв к действию</h2>
+                <p class="modal-sub" data-i18n="modal_sub">Готов варить лучший кофе в стране?</p>
+
+                <form id="vacancyForm" class="vacancy-form">
+                    <div class="field">
+                        <label for="firstName" data-i18n="f_name">Имя</label>
+                        <input type="text" id="firstName" required>
+                    </div>
+                    <div class="field">
+                        <label for="lastName" data-i18n="f_surname">Фамилия</label>
+                        <input type="text" id="lastName" required>
+                    </div>
+                    <div class="field">
+                        <label for="phone" data-i18n="f_phone">Телефон</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+                    <div class="field">
+                        <label for="email" data-i18n="f_email">Почта</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="city" data-i18n="f_city">Город</label>
+                        <input type="text" id="city" required>
+                    </div>
+                    <div class="field role-field">
+                <label for="role" data-i18n="f_role">Желаемая должность</label>
+                <input type="text" id="role" autocomplete="off" required>
+                <div class="role-popup" id="rolePopup">
+                    <button type="button" class="role-option" data-value="Менеджер">Менеджер</button>
+                    <button type="button" class="role-option" data-value="Бариста">Бариста</button>
+                    <button type="button" class="role-option" data-value="Уборщик">Уборщик</button>
+                    <button type="button" class="role-option" data-value="Пекарь / Кондитер">Пекарь / Кондитер</button>
+                    <button type="button" class="role-option" data-value="Специалист производства">Специалист производства</button>
+                </div>
+        </div>
+
+                    <button type="submit" class="send-btn" data-i18n="btn_send">Отправить анкету &gt;</button>
+                    
+                </form>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footerTop">
+                <div>
+                    <img src="Images/© 2026 Coffee Dr..png" alt="Coffee Dr Logo" draggable="false" width="250">
+                    <p data-i18n="rights">© 2026 Coffee Dr. Все права защищены.</p>
+                </div>
+                <div class="stores">
+                    <a href="https://play.google.com/" target="_blank"><img src="Images/Google play.png" alt="Google Play" width="130"></a>
+                    <a href="https://www.apple.com/app-store/" target="_blank"><img src="Images/App Store.png" alt="App Store" width="130"></a>
+                </div>
+                <div class="contacts">
+                    <h2 data-i18n="contacts">Контакты</h2>
+                    <a href="tel:+77057638126">+7 705 763 81 26</a>
+                    <a href="tel:+77472498429">+7 747 249 84 29</a>
+                    <a href="mailto:feedback@coffeedr.kz" class="mail">feedback@coffeedr.kz</a>
+                </div>
+            </div>
+            <span class="cookies" data-i18n="cookies">Используя наш сайт, вы соглашаетесь на Сбор cookies и обработку персональных данных</span>
+        </footer>
+
+        <script src="Vacancy.js"></script>
+    </body>
+</html>
