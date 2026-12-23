@@ -1,0 +1,470 @@
+<html>
+    <head>
+        <title>Coffee Dr</title>
+        <link rel="stylesheet" href="main.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="icon" type="image/png" href="Images/Сердечко.png">
+    </head>
+    <body>
+        
+        <nav class="hat">
+            <div class="Choose">
+                <ul>
+                    <li id="OpenCoffeeDr">Coffee Dr ⌵</li>
+                    <li class="cannot">Акции</li>
+                    <li class="cannot">Кейтеринг</li>
+                    <li class="cannot">Бонусы</li>
+                </ul>
+            </div>
+
+            <div class="links">
+                <ul>
+                    <li><a href="https://www.tiktok.com/" target="_blank"><img src="Images/Тик ток.png" alt="Tik tok" width="35" draggable="false"></a></li>
+                    <li><a href="https://www.Instagram.com/" target="_blank"><img src="Images/Инстаграм.png" alt="Instagram" width="35" draggable="false"></a></li>
+                    <li><a href="https://www.YouTube.com/" target="_blank"><img src="Images/Ютуб.png" alt="YouTube" width="35" draggable="false"></a></li>
+                </ul>
+            </div>
+            <div class="Languages">
+                <ul>
+                    <li><img src="Images/Язык смена.png" width="35" alt="Язык" draggable="false"></li>
+                    <li>Язык</li>
+                </ul>
+            </div>
+        </nav>
+        
+        <nav class="Chooseinhat" id="Chooseinhat">
+            <div class="modal-container" id="modal-container">
+                <div class="modal">
+                    <ul>
+                        <li><a href="Our Place.html" target="_blank">Наши места</a></li>
+                        <li><a href="About us.html" target="_blank">О нас</a></li>
+                        <li><a href="Vacancy.html" target="_blank">Работа в Coffee Dr</a></li>
+                        <li id="close" class="closeButton">Закрыть</li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="soon-overlay" id="soon-overlay">
+            <div class="soon-box">
+                <p id="soon-title">Раздел скоро появится</p>
+                <span>Эта функция пока недоступна, мы уже работаем над ней и скоро добавим.</span>
+                <button type="button" class="soon-close" id="soon-close">Выйти</button>
+            </div>
+        </div>
+
+
+        <header class="mainInfo">
+                <img src="Images/Coffee Dr Logo.png" width="280" alt="Coffee Dr Logo" draggable="false">
+                <div class="cities" id="cities">
+                    <p id="City" class="city">Актобе</p>
+                    <p>Доставка доступна от суммы 1500 тенге</p>
+                    <span id="location" class="location">Выберите на карте своё место жительства</span>
+                </div>
+
+                
+                <div class="Profile" >
+                    <img src="Images/Profile.png" alt="Profile" draggable="false" >
+                    <p draggable="false"  class="cannot">Профиль</p>
+                </div>
+            </header>
+            <div class="cities-overlay" id="cities-overlay">
+                    <div class="cities-box">
+                        <p class="cities-title">Выберите город</p>
+                        <div class="cities-grid">
+                            <ul class="first">
+                                <li><button type="button">Актобе</button></li>
+                                <li><button type="button">Актау</button></li>
+                                <li><button type="button">Астана</button></li>
+                                <li><button type="button">Алматы</button></li>
+                                <li><button type="button">Шымкент</button></li>
+                            </ul>
+                            <ul class="second">
+                                <li><button type="button">Кызылорда</button></li>
+                                <li><button type="button">Семей</button></li>
+                                <li><button type="button">Тараз</button></li>
+                                <li><button type="button">Туркестан</button></li>
+                                <li><button type="button">Уральск</button></li>
+                            </ul>
+                            <ul class="third">
+                                <li><button type="button">Атырау</button></li>
+                                <li><button type="button">Жезказган</button></li>
+                                <li><button type="button">Караганда</button></li>
+                                <li><button type="button">Кокшетау</button></li>
+                                <li><button type="button">Костанай</button></li>
+                            </ul>
+                            <ul class="four">
+                                <li><button type="button">Павлодар</button></li>
+                                <li><button type="button">Петропавловск</button></li>
+                                <li><button type="button">Талдыкорган</button></li>
+                                <li><button type="button">Усть-Каменогорск</button></li>
+                                <li><button type="button">Конаев</button></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+<div class="addr-overlay" id="map-overlay">
+    <div class="addr-map" id="map"></div>
+
+    <button type="button" class="addr-close" id="map-close">✕</button>
+
+    <div class="addr-panel">
+        <button type="button" class="addr-city-badge" id="addr-city-badge">Актобе</button>
+
+        <h3 class="addr-title">Передвиньте метку или укажите ваш адрес</h3>
+        <p class="addr-subtitle">Цены, меню и акции зависят от адреса</p>
+
+        <div class="addr-field addr-field-main">
+            <label for="addr-input">Город, улица и дом</label>
+            <input type="text" id="addr-input" placeholder="Например, Абилкайыр хана, 48">
+            <button type="button" class="addr-clear" id="addr-clear">✕</button>
+        </div>
+
+        <div class="addr-row">
+            <input type="text" id="addr-entrance" placeholder="Подъезд">
+            <input type="text" id="addr-door" placeholder="Код двери">
+        </div>
+
+        <div class="addr-row">
+            <input type="text" id="addr-floor" placeholder="Этаж">
+            <input type="text" id="addr-flat" placeholder="Квартира">
+        </div>
+
+        <input type="text" class="addr-comment" id="addr-comment" placeholder="Комментарий к адресу">
+
+        <button type="button" class="addr-submit" id="addr-submit">Заказать сюда</button>
+    </div>
+</div>
+
+<script src="https://api-maps.yandex.ru/2.1/?apikey=ВАШ_КЛЮЧ&lang=ru_RU"></script>
+
+
+        <main class="menu">
+            <ul class="categories">
+                <li><a href="#coffee">Кофе</a></li>
+                <li><a href="#drinks">Напитки</a></li>
+                <li><a href="#bakery">Выпечки</a></li>
+                <li class="cannot">Комбо</li>
+                <li class="cannot">Для бонусов</li>
+            </ul>
+  
+            <section id="coffee" class="category">
+                <h2 class="articles">Кофе</h2>
+                <div class="cards">
+
+                    <article class="card">
+                        <img src="Images/Эспрессо.png" alt="Эспрессо" draggable="false">
+                        <h3 id="NameOfCoffee">Эспрессо</h3>
+                        <p id="Price" class="Price">От 650 тг.</p>
+                    </article>          
+                    
+                    <article class="card">
+                        <img src="Images/Капучино.png" alt="Капучино" draggable="false">
+                        <h3 id="NameOfCoffee">Капучино</h3>
+                        <p id="Price" class="Price">От 1150 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Американо.png" alt="Американо" draggable="false">
+                        <h3 id="NameOfCoffee">Американо</h3>
+                        <p id="Price" class="Price">От 990 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Латте.png" alt="Латте" draggable="false">
+                        <h3 id="NameOfCoffee">Латте</h3>
+                        <p id="Price" class="Price">От 1390 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Раф.png" alt="Раф" draggable="false">
+                        <h3 id="NameOfCoffee">Раф</h3>
+                        <p id="Price" class="Price">От 1500 тг.</p>
+                    </article>          
+                    
+                    <article class="card">
+                        <img src="Images/Флэт Уайт.png" alt="Флэт Уайт" draggable="false">
+                        <h3 id="NameOfCoffee">Флэт Уайт</h3>
+                        <p id="Price" class="Price">От 1150 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Мокачино.png" alt="Мокачино" draggable="false">
+                        <h3 id="NameOfCoffee">Мокачино</h3>
+                        <p id="Price" class="Price">От 1650 тг.</p>
+                    </article>
+
+                    <article class="card">
+                         <span class="badge">Новинка</span>
+                        <img src="Images/Аффогато.png" alt="Аффогато" draggable="false">
+                        <h3 id="NameOfCoffee">Аффогато</h3>
+                        <p id="Price" class="Price">От 1290 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="soon-label">Скоро</span>
+                        <div class="soon">
+                            <img src="Images/Американо.png" alt="Скоро" draggable="false">
+                            <h3 id="NameOfCoffee">Скоро</h3>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <span class="soon-label">Скоро</span>
+                        <div class="soon">
+                            <img src="Images/Какао.png" alt="Скоро" draggable="false">
+                            <h3 id="NameOfCoffee">Скоро</h3>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="drinks" class="category">
+                <h2 class="articles">Напитки</h2>
+                <div class="cards">
+                     <article class="card">
+                        <img src="Images/Матча.png" alt="Матча" draggable="false">
+                        <h3 id="NameOfCoffee">Матча</h3>
+                        <p id="Price" class="Price">От 1290 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Какао.png" alt="Какао" draggable="false">
+                        <h3 id="NameOfCoffee">Какао</h3>
+                        <p id="Price" class="Price">От 1350 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Пунш.png" alt="Пунш" draggable="false">
+                        <h3 id="NameOfCoffee">Пунш</h3>
+                        <p id="Price" class="Price">От 1300 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/чай.png" alt="Чай" draggable="false">
+                        <h3 id="NameOfCoffee">Чай</h3>
+                        <p id="Price" class="Price">От 400 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Смузи.png" alt="Смузи" draggable="false">
+                        <h3 id="NameOfCoffee">Смузи</h3>
+                        <p id="Price" class="Price">От 1450 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="soon-label">Скоро</span>
+                        <div class="soon">
+                        <img src="Images/чай.png" alt="Скоро" draggable="false">
+                        <h3 id="NameOfCoffee">Скоро</h3>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+             <section id="bakery" class="category">
+                <h2 class="articles">Выпечки</h2>
+                <div class="cards">
+                     <article class="card">
+                        <img src="Images/Круассаны.png" alt="Круассаны" draggable="false">
+                        <h3 id="NameOfCoffee">Круассаны</h3>
+                        <p id="Price" class="Price">От 850 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Круассан-сэндвичи.png" alt="Круассан-сэндвичи" draggable="false">
+                        <h3 id="NameOfCoffee">К-Сэндвич</h3>
+                        <p id="Price" class="Price">От 2090 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/маффины.png" alt="Маффины" draggable="false">
+                        <h3 id="NameOfCoffee">Маффины</h3>
+                        <p id="Price" class="Price">От 600 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Чизкейки.png" alt="Чизкейки" draggable="false">
+                        <h3 id="NameOfCoffee">Чизкейки</h3>
+                        <p id="Price" class="Price">От 1560 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Медовик.png" alt="Медовик" draggable="false">
+                        <h3 id="NameOfCoffee">Медовик</h3>
+                        <p id="Price" class="Price">От 1200 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Наполеон.png" alt="Наполеон" draggable="false">
+                        <h3 id="NameOfCoffee">Наполеон</h3>
+                        <p id="Price" class="Price">От 1290 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Красный бархат.png" alt="Красный бархат" draggable="false">
+                        <h3 id="NameOfCoffee">К-бархат</h3>
+                        <p id="Price" class="Price">От 1300 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Вупи Пай.png" alt="Вупи Пай" draggable="false">
+                        <h3 id="NameOfCoffee">Вупи Пай</h3>
+                        <p id="Price" class="Price">От 1500 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Панкейки.png" alt="Панкейки" draggable="false">
+                        <h3 id="NameOfCoffee">Панкейки</h3>
+                        <p id="Price" class="Price">От 690 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Рулеты.png" alt="Рулеты" draggable="false">
+                        <h3 id="NameOfCoffee">Рулеты</h3>
+                        <p id="Price" class="Price">От 750 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Хачапури.png" alt="Хачапури" draggable="false">
+                        <h3 id="NameOfCoffee">Хачапури</h3>
+                        <p id="Price" class="Price">От 560 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <img src="Images/Самса.png" alt="Самса" draggable="false">
+                        <h3 id="NameOfCoffee">Самса</h3>
+                        <p id="Price" class="Price">От 500 тг.</p>
+                    </article>
+
+                    <article class="card">
+                        <span class="soon-label">Скоро</span>
+                        <div class="soon">
+                        <img src="Images/маффины.png" alt="Скоро" draggable="false">
+                        <h3 id="NameOfCoffee">Скоро</h3>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <span class="soon-label">Скоро</span>
+                        <div class="soon">
+                        <img src="Images/маффины.png" alt="Скоро" draggable="false">
+                        <h3 id="NameOfCoffee">Скоро</h3>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <span class="soon-label">Скоро</span>
+                        <div class="soon">
+                        <img src="Images/маффины.png" alt="Скоро" draggable="false">
+                        <h3 id="NameOfCoffee">Скоро</h3>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <span class="soon-label">Скоро</span>
+                        <div class="soon">
+                        <img src="Images/маффины.png" alt="Скоро" draggable="false">
+                        <h3 id="NameOfCoffee">Скоро</h3>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <div class="basket" id="basket">
+                <button type="button" class="cart" aria-label="Корзина">
+                    <img src="Images/basket.png" alt="basket" draggable="false" width="50px" height="50px">
+                    <span class="cartCount" id="cartCount"></span>
+                </button>
+            </div>
+        <div class="cartOverlay" id="cartOverlay">
+            <div id="AddToCart" class="AddToCart">
+                <img src="Images/Coffee.png" alt="Coffee" draggable="false">
+
+                <div class="info">
+                    <h2 id="NameOfDrinks" class="NameOfDrinks">Название Напитка</h2>
+                    
+                    <ul class="size" id="size">
+                        <li id="small" class="small">0.2</li>
+                        <li id="medium" class="medium">0.35</li>
+                        <li id="large" class="large">0.5</li>
+                     </ul>
+
+                    <span class="ChooseMl">Выберите себе объём</span>
+                    <div class="countBox" id="countBox">
+                        <select id="syrup">
+                        <option>Без сиропа</option>
+                        <option>Кленовый сироп</option>
+                        <option>Шоколадный сироп</option>
+                        <option>Клубничный сироп</option>
+                        </select>
+                        <div class="counter">
+                            <button type="button" id="minus">−</button>
+                            <span id="count">1</span>
+                            <button type="button" id="plus">+</button>
+                        </div>
+                    </div>
+                    <span class="TotalPrice" id="TotalPrice">Цена</span>
+                    
+                    <button class="ToCart" id="ToCart">В корзину</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="orderOverlay" id="orderOverlay">
+    <div class="orderBox">
+        <div id="stepCart">
+            <h2>Корзина</h2>
+            <div id="cartList"></div>
+            <h3>Итого: <span id="cartTotal"></span></h3>
+            <button type="button" class="orderBtn" id="buy">Купить</button>
+        </div>
+        <div id="stepType" hidden>
+            <h2>Как получить заказ?</h2>
+            <button type="button" class="orderBtn" id="pickup">Забрать с собой</button>
+            <button type="button" class="orderBtn" id="delivery">Доставка</button>
+            <button type="button" class="orderBtn" id="table">На столик</button>
+        </div>
+        <div id="stepTable" hidden>
+            <h2>Выберите столик</h2>
+            <div class="tables">
+                <button type="button" class="orderBtn tableBtn">1</button>
+                <button type="button" class="orderBtn tableBtn">2</button>
+                <button type="button" class="orderBtn tableBtn">3</button>
+                <button type="button" class="orderBtn tableBtn">4</button>
+                <button type="button" class="orderBtn tableBtn">5</button>
+                <button type="button" class="orderBtn tableBtn">6</button>
+            </div>
+        </div>
+        <div id="stepPay" hidden>
+            <h2>Способ оплаты</h2>
+            <button type="button" class="orderBtn payBtn">Наличными</button>
+            <button type="button" class="orderBtn payBtn">Картой</button>
+        </div>
+        <div id="stepDone" hidden>
+            <h2>Заказ принят!</h2>
+            <p id="doneText"></p>
+        </div>
+    </div>
+</div>
+        <footer class="footer">
+            <div class="footerTop">
+                <div>
+                    <img src="Images/© 2026 Coffee Dr..png" alt="Coffee Dr Logo" draggable="false" width="250">
+                    <p>© 2026 Coffee Dr. Все права защищены.</p>
+                </div>
+                <div class="stores">
+                    <a href="https://play.google.com/" target="_blank"><img src="Images/Google play.png" alt="Google Play" width="130"></a>
+                    <a href="https://www.apple.com/app-store/" target="_blank"><img src="Images/App Store.png" alt="App Store" width="130"></a>
+                </div>
+                <div class="contacts">
+                    <h2>Контакты</h2>
+                    <a href="tel:+77057638126">+7 705 763 81 26</a>
+                    <a href="tel:+77472498429">+7 747 249 84 29</a>
+                    <a href="mailto:feedback@coffeedr.kz" class="mail">feedback@coffeedr.kz</a>
+                </div>
+            </div>
+            <span class="cookies">Используя наш сайт, вы соглашаетесь на Сбор cookies и обработку персональных данных</span>
+        </footer>
+    </main>
+    <script src="main.js"></script>
+
+    </body>
+</html>
