@@ -1,0 +1,1128 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Encode+Sans+Expanded:wght@100;200;300;400;500;600;700;800;900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Isometra&family=Oswald:wght@200..700&display=swap');
+body{
+    background-color: #282222;
+    font-family: "Comfortaa", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+.hat{
+    position: relative;
+    z-index: 50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px max(24px, calc((100% - 1066px) / 2)); /* изменено */
+    font-family: "Comfortaa", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    border-bottom: 2px solid #E57A00;
+    box-shadow: 0 0 0 1px #ff6b00,
+    0 1px 10px rgba(229, 122, 0, 1);
+    -webkit-user-select: none;
+    user-select: none;
+}
+.hat .links{
+    margin-left: clamp(24px, 7vw, 105px); /* изменено */
+}
+.hat .Languages{
+    margin-left: auto;
+}
+.hat .Choose ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    align-content: center;
+    list-style: none;
+    transition: 0.3s ease-out;
+    color: white;
+    white-space: nowrap;
+}
+.hat .Choose ul li{
+    transition: 0.2s ease-out;
+    color: white;
+    cursor: pointer;
+    
+}
+.hat .Choose ul li:hover{
+    transition: 0.2s ease-in;
+    color:#E57A00;
+}
+.hat .links ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 14px; /* изменено */
+    align-content: center;
+    list-style: none;
+    cursor: pointer;
+}
+.hat .Languages ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 10px;
+    pointer-events: none;
+    pointer-events: auto;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-user-drag: none;
+    cursor: pointer;
+}
+.hat .Languages ul{
+    transition: 0.3s ease-out;
+    color: white;
+}
+.hat .Languages ul:hover{
+    transition: 0.3s ease-in;
+    color:#E57A00;
+}
+.Chooseinhat .modal-container{
+    top:0;
+    left: 0;
+    margin-left: max(12px, calc((100% - 1066px) / 2 - 55px)); /* изменено */
+    margin-top: 2px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    -webkit-user-select: none;
+    user-select: none;
+    position: relative;
+    z-index: 50;
+}
+.Chooseinhat .modal-container.show{
+    pointer-events: auto;
+    opacity: 1;
+    transform: translateY(0);
+}
+.modal{
+    display: flex;
+    align-items: center;
+    background-color: #2E2727;
+    width: 217px; /* изменено: вместе с padding будет 272px */
+    height: 120px;
+     
+    border-radius: 10px;
+    padding-left: 30px; 
+    padding-right: 20px;
+    padding-top:15px;
+    box-shadow: 0 0 0 1px #ff6b00,
+    0 0px 35px rgba(229, 122, 0, 1);
+    transform: translateY(12px);
+    transition: transform 0.25s ease;
+}
+.modal ul{
+    list-style: none;
+    align-items: center;
+}
+.modal ul li a{
+    transition: 0.3s ease;
+    color: white;
+}
+.modal ul li a:hover{
+    transition: 0.3s ease-out;
+    color:#E57A00;
+}
+.modal ul li{
+    padding-bottom: 5px;
+    justify-content: center;
+}
+.closeButton{
+    transition: 0.2s ease-out;
+    text-align: end;
+    color: rgba(255,255,255, 0.6);
+    font-size: 14px;
+    cursor: pointer;
+}
+.closeButton:hover{
+    transition: 0.2s ease-in;
+    color:#E57A00;
+}
+ 
+.soon-overlay{
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+    z-index: 1000;
+    font-family: "Comfortaa", sans-serif;
+    -webkit-user-select: none;
+    user-select: none;
+}
+.soon-overlay.show{
+    opacity: 1;
+    pointer-events: auto;
+}
+.soon-box{
+    background-color: #2E2727;
+    color: white;
+    width: min(90%, 400px);
+    padding: 28px 24px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 0 0 1px #ff6b00, 0 0 35px rgba(229, 122, 0, 0.6);
+    transform: translateY(12px);
+    transition: transform 0.25s ease;
+}
+.soon-overlay.show .soon-box{
+    transform: translateY(0);
+}
+.soon-box p{
+    font-size: 22px;
+    color: #E57A00;
+    margin-bottom: 12px;
+}
+.soon-box span{
+    display: block;
+    font-size: 15px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 22px;
+}
+.soon-close{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #E57A00;
+    color: #1c1616;
+    font-family: "Comfortaa", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.soon-close:hover{
+    background-color: #ff8c3b;
+}
+ 
+.mainInfo{
+    position: absolute;
+    z-index: 40;
+    width: min(1066px, 100% - 48px); /* изменено */
+    top: 0px;
+    left:0px;
+    right: 0px; /* изменено */
+    flex-wrap: wrap;  
+    display: flex;
+    align-items: center; /* изменено */
+    margin: 142px auto 0; /* изменено */
+    
+}
+.menu {
+    position: relative;
+    z-index: 1;
+}
+.cities{
+    position: relative; /* изменено */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 741px;
+    
+    margin-left: 50px; /* изменено */
+    margin-bottom: 0px; /* изменено */
+ 
+    font-family: "Comfortaa", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+/* изменено: текст про доставку под городом */
+.cities > p:nth-child(2){
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 4px;
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.6);
+    white-space: nowrap;
+}
+.mainInfo img{
+    pointer-events: none;
+}
+.city{
+    color:white;
+    background-color: #E57A00;
+    padding: 8px 20px; /* изменено */
+    border-radius: 25px 0 0 25px;
+    transition: all 0.3s ease-out;
+    cursor: pointer;
+}
+.city:hover{
+    transition: all 0.3s ease-in;
+    background-color: white;
+    color:#E57A00;
+    box-shadow: 0 0 0 1px #ff6b00,
+    0 1px 15px rgba(229, 122, 0, 1);
+}
+.location{
+     transition: all 0.3s ease-out;
+    color:#E57A00;
+    background-color: #393030;
+    padding: 8px 15px 8px 10px; /* изменено */
+    border-radius: 0 25px 25px 0;
+    white-space: nowrap;
+    cursor: pointer;
+    min-width: 400px; /* изменено */
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.location:hover{
+    transition: all 0.3s ease-in;
+    background-color: #E57A00;
+    color: white;
+    box-shadow: 0 0 0 1px white,
+    0 1px 15px rgba(255, 255, 255, 1);
+}
+.cities-overlay{
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background-color: rgba(0, 0, 0, 0.65);
+    font-family: "Comfortaa", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: white;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+    -webkit-user-select: none;
+    user-select: none;
+    
+}
+ 
+.cities-overlay.show{
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+ 
+.cities-box{
+    width: min(100%, 820px);
+    padding: 28px 32px;
+    border-radius: 14px;
+    background-color: #2E2727;
+    box-shadow: 0 0 0 1px #ff6b00, 0 0 35px rgba(229, 122, 0, 0.55);
+    transform: translateY(12px);
+    transition: transform 0.25s ease;
+}
+ 
+.cities-overlay.show .cities-box{
+    transform: translateY(0);
+}
+ 
+.cities-title{
+    text-align: center;
+    font-size: 22px;
+    color: #E57A00;
+    margin-bottom: 22px;
+}
+ 
+.cities-grid{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(140px, 1fr));
+    gap: 12px 24px;
+}
+ 
+.cities-box ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+ 
+.cities-box li button{
+    width: 100%;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+ 
+.cities-box li button:hover{
+    color: #E57A00;
+    background-color: rgba(229, 122, 0, 0.12);
+}
+.addr-overlay{
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: #181414;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+    font-family: "Comfortaa", sans-serif;
+    color: white;
+}
+.addr-overlay.show{
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+.addr-map{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+.addr-close{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 10;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background-color: #241f1f;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+.addr-panel{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+    width: min(410px, calc(100% - 40px));
+    background-color: #1a1616;
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+}
+.addr-city-badge{
+    border: none;
+    border-radius: 999px;
+    padding: 6px 14px;
+    background-color: #2f2929;
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    margin-bottom: 14px;
+}
+.addr-title{
+    font-size: 24px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+.addr-subtitle{
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.65);
+    margin-bottom: 16px;
+}
+.addr-field{
+    position: relative;
+    background-color: #2c2626;
+    border: 1px solid #E57A00;
+    border-radius: 14px;
+    padding: 8px 38px 8px 14px;
+    margin-bottom: 10px;
+}
+.addr-field label{
+    display: block;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 2px;
+}
+.addr-field input{
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+}
+.addr-clear{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    font-size: 14px;
+}
+.addr-row{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.addr-row input,
+.addr-comment{
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 14px;
+    background-color: #2c2626;
+    color: white;
+    padding: 13px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+.addr-comment{
+    margin-bottom: 14px;
+}
+.addr-submit{
+    width: 100%;
+    border: none;
+    border-radius: 14px;
+    padding: 14px;
+    background-color: #E57A00;
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.addr-submit:hover{
+    background-color: #ff8c3b;
+}
+
+.mainInfo .Profile{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 36px;
+    margin-left: auto;
+    margin-bottom: 0px;
+    margin-left: 10px;
+    padding: 0 12px;
+    background-color: #E57A00;
+    border-radius: 16px;
+    font-size: 15px;
+    color: white;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-user-drag: none;
+    cursor: pointer;
+    transition: all 1s ease;
+}
+.mainInfo .Profile:hover{
+    box-shadow: 0 0 0 1px white,
+    0 0px 35px rgba(229, 122, 0, 1);
+}
+.mainInfo .Profile img{
+    height: 28px;
+    align-self: flex-end;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+.menu{
+    background-color: #372F2F;
+    margin-top: 50px;
+    border-radius: 35px 35px 0 0;
+    z-index: 100;
+}
+.categories{
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    display: flex;
+    flex-wrap: wrap;           
+    align-items: center;
+    gap: 15px 50px;
+    list-style: none;
+    font-size: 22px;
+    background-color: #372F2F;
+    border-radius: 35px 35px 0 0;
+    /* одинаковые отступы слева и справа, как у шапки */
+    padding: 45px max(24px, calc((100% - 1066px) / 2)) 20px;
+    
+}
+.categories a{
+    color: white;
+    transition: color 0.3s ease;
+    -webkit-user-select: none;
+    user-select: none;
+}
+.categories .cannot{
+    color: white;
+    transition: color 0.3s ease;
+}
+.categories a:hover{
+     color: #E57A00;
+}
+.categories .cannot:hover{
+    color: #E57A00;
+}
+.categories .cannot{
+    cursor: pointer;
+    user-select: none;
+}
+.articles{
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.category{
+    width: min(1066px, 100% - 48px);
+    margin: 0 auto;
+    margin-top: 15px;
+    color: white;
+    scroll-margin-top: 100px;   /* чтобы панель не закрывала заголовок */
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.cards{
+    -webkit-user-select: none;
+    user-select: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 60px 60px;
+    margin-top: 40px;
+}
+.cards img{
+    width: 100%;
+    height: 75%;
+    align-content: center;
+}
+.card{
+    position: relative;
+    border: 1px solid #4F3F3F;
+    background-color: #4F3F3F;
+    border-radius: 30px;
+    padding: 15px 15px 25px 15px;
+    box-shadow: 0 0 0 0px black,
+    0 10px 12px rgba(0, 0, 0, 0.5);
+    transition: all 0.25s ease-out;
+    margin-bottom: 5px;
+}
+.card:hover{
+    transition: all 0.25 ease-in;
+    box-shadow: 0 0 0 1px #E57A00,
+    0 0 25px rgba(229, 122, 0, 1);
+    transform:translate(0px, -10px);
+}
+.card h3{
+    padding: 10 px 0 0 0;
+    display: flex;
+    justify-content: center;
+    font-weight: 700;
+}
+.card p{
+    width: fit-content;
+    margin: 6px auto 0;
+    padding: 6px 12px;
+    border-radius: 13px;
+    font-size: 16px;
+    background-color: #201919;
+    transition: all 0.4s ease;
+}
+.card p:hover{
+    transition: all 0.4s ease-out;
+    background-color: #E57A00;
+}
+.card p:active{
+    background-color: white;
+    color: #E57A00;
+    transition: all 0.2s ease;
+}
+.badge{
+    position: absolute;
+    background-color: red;
+    font-size: 16px;
+    padding: 7px 15px;
+    border-radius: 12px;
+    top: 5%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    transform: rotate(25deg);
+}
+.card .soon{
+    filter:blur(8px);
+}
+.soon-label{
+    position: absolute;
+    top: 40%;
+    left: 0%;
+    z-index: 10;
+    width: 90%;
+    padding: 6px 12px;
+    text-align: center;
+    background-color: red;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    transform: translate(-50%, -50%); 
+    transform: rotate(17deg);
+    font-size: 32px;
+}
+.cart{
+    position: fixed;
+    right: 30px;
+    bottom: 30px;           
+    z-index: 100;           
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 100%;     
+    background-color: #CF6D0E;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.cart:hover{
+    background-color: #CF6D0E;
+    box-shadow: 0 0px 15px rgba(229, 112, 0, 1);
+    transform: translate(0px, -5px);
+    transition: all 0.3s ease;
+}
+
+.AddToCart{
+    position:fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    width: min(620px, 100% - 32px);
+    box-sizing: border-box;
+    padding: 50px 60px;
+    background-color: #2C2C2C;
+    color:white;
+    user-select: none;
+    border-radius: 25px;
+    opacity: 0;
+    transform: translate(-50%, -30%);
+    transition: all 0.15s ease-out;
+}
+.AddToCart.show{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+    transition: all 0.25s ease;
+}
+.AddToCart img{
+    width: 140px;
+}
+.info{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.NameOfDrinks{
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+.size{
+    display: flex;
+    list-style: none;
+    background-color: #212121;
+    border-radius: 35px;
+}
+.size li{
+    flex:1;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.size{
+    position: relative;
+    isolation: isolate;
+}
+.size::before{             
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: calc(100% / 3);
+    height: 100%;
+    border-radius: 30px;
+    background-color: #E57A00;
+    z-index: -1;
+    transition: transform 0.3s ease;
+}
+.size:has(#medium.active)::before{
+    transform: translateX(100%);
+}
+.size:has(#large.active)::before{
+    transform: translateX(200%);
+}
+.ChooseMl{
+    margin-top: 6px;
+    font-size: 12px;
+    opacity: 0.6;
+}
+.TotalPrice{
+    align-self: flex-end;
+    margin: 30px 0 8px;
+    font-size: 20px;
+}
+.ToCart{
+    align-self: flex-end;
+    border: none;
+    background-color: #E57A00;
+    font-family: "Comfortaa", sans-serif;
+    font-size: 18px;
+    padding: 10px 30px;
+    cursor: pointer;
+    border-radius: 25px;
+    color:white;
+    transition: all 0.3s ease;
+}
+.ToCart:hover{
+    transition: all 0.3s ease-in;
+    box-shadow: 0 0 0 1px white,
+    0 0 10px white;
+}
+.ToCart:active{
+    transition: all 0.05s ease-in-out;
+    background-color: white;
+    color:#E57A00
+}
+.cartOverlay{
+    position: fixed;
+    inset: 0;
+    z-index: 150;
+    backdrop-filter: blur(12px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s, visibility 0.25s;
+}
+.cartOverlay.show{
+    opacity: 1;
+    visibility: visible;
+    transition: all 0.25s;
+}
+body:has(.cart-overlay.show){
+    overflow: hidden;
+}
+.categories a{
+    padding: 8px 16px;
+    margin: -8px -16px;
+    border-radius: 20px;
+}
+.categories a.current,
+.categories a.current:hover{
+    background-color: #E57A00;
+    color: white;
+}
+.cartCount{
+    display: none;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    min-width: 26px;
+    height: 26px;
+    line-height: 26px;
+    border-radius: 13px;
+    background-color: red;
+    color: white;
+    font-size: 14px;
+}
+.countBox{
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+.counter{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #212121;
+    border-radius: 30px;
+    padding: 5px;
+}
+.counter button,
+.row button{
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+    background-color: #E57A00;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+#syrup{
+    padding: 8px 12px;
+    border-radius: 12px;
+    background-color: #212121;
+    color: white;
+    font-family: "Comfortaa", sans-serif;
+}
+.orderOverlay{
+    position: fixed;
+    inset: 0;
+    z-index: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(12px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s, visibility 0.25s;
+}
+.orderOverlay.show{
+    opacity: 1;
+    visibility: visible;
+}
+.orderBox{
+    width: min(520px, 100% - 32px);
+    max-height: 80vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 30px;
+    border-radius: 25px;
+    background-color: #2C2C2C;
+    color: white;
+    text-align: center;
+}
+.orderBox h2,
+.orderBox h3{
+    margin-bottom: 20px;
+}
+.row{
+    display: grid;
+    grid-template-columns: 1fr 34px 30px 34px 100px;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    text-align: left;
+}
+.row small{
+    display: block;
+    opacity: 0.6;
+}
+.row b{
+    text-align: center;
+}
+#cartList{
+    margin-bottom: 20px;
+}
+.orderBtn{
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background-color: #E57A00;
+    color: white;
+    font-family: "Comfortaa", sans-serif;
+    font-size: 18px;
+    cursor: pointer;
+}
+.orderBtn:disabled{
+    opacity: 0.4;
+    cursor: default;
+}
+.tables{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+body:has(.cartOverlay.show),
+body:has(.orderOverlay.show){
+    overflow: hidden;
+}
+.menu{
+    padding-bottom: 0;
+}
+.footer{
+    background-color: #E57A00;
+    border-radius: 35px 35px 0 0;
+    margin-top: 45px;
+    padding: 30px 0 12px;
+    color: white;
+}
+.footerTop{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    width: min(1066px, 100% - 48px);
+    margin: 0 auto;
+    font-size: 16px;
+}
+.stores{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.contacts{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+}
+.contacts h2{
+    font-size: 22px;
+    font-weight: 400;
+}
+.contacts a{
+    color: white;
+}
+.contacts .mail{
+    text-decoration: underline;
+}
+.cookies{
+    display: block;
+    margin-top: 15px;
+    padding: 0 24px;
+    text-align: center;
+    font-size: 11px;
+    opacity: 0.7;
+}
+@media (max-width: 1100px){
+    .Chooseinhat{
+        position: absolute;
+        left: 0;
+        width: 100%;
+        z-index: 200;
+        pointer-events: none;
+    }
+    .mainInfo{
+        position: static;
+        margin: 24px auto;
+        justify-content: space-between;
+    }
+    .Profile{
+        margin-left: auto;
+    }
+    .cities{
+        order: 1;
+        flex-basis: 100%;
+        max-width: none;
+        margin: 16px 0 20px;
+    }
+    .location{
+        flex: 1;
+        min-width: 0;
+    }
+    .menu{
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 768px){
+    .hat{
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .hat .Choose{
+        width: 100%;
+    }
+    .hat .Choose ul{
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 10px 22px;
+    }
+    .hat .links{
+        margin-left: 0;
+    }
+    .mainInfo > img{
+        width: 190px;
+    }
+    .categories{
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 36px;
+        padding-top: 20px;
+        font-size: 18px;
+        white-space: nowrap;
+    }
+    .footerTop{
+        flex-direction: column;
+        text-align: center;
+    }
+    .contacts{
+        align-items: center;
+    }
+    .cities-box{
+        max-height: 100%;
+        overflow-y: auto;
+        box-sizing: border-box;
+    }
+    .cities-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .addr-panel{
+        box-sizing: border-box;
+        max-height: calc(100% - 40px);
+        overflow-y: auto;
+    }
+}
+
+@media (max-width: 560px){
+    body{
+        font-size: 16px;
+    }
+    .cards{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 14px;
+    }
+    .cards img{
+        height: auto;
+    }
+    .soon-label{
+        font-size: 20px;
+    }
+    .city{
+        padding: 8px 14px;
+    }
+    .location{
+        font-size: 14px;
+    }
+    .AddToCart{
+        flex-direction: column;
+        gap: 20px;
+        padding: 24px;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+    .info{
+        flex: none;
+        width: 100%;
+    }
+    .orderBox{
+        padding: 20px;
+    }
+    .row{
+        grid-template-columns: 1fr 34px 24px 34px 70px;
+        font-size: 14px;
+    }
+}
